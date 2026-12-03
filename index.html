@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Los 5 Números Perfectos</title>
+<style>
+  body { font-family: Arial, sans-serif; background: #0f172a; color: white; margin: 0; padding: 20px; text-align: center; }
+  h1 { color: #facc15; font-size: 32px; }
+  p { color: #cbd5e1; max-width: 600px; margin: 0 auto 25px auto; line-height: 1.6; }
+  .contenedor { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; }
+  .tarjeta { background: white; color: #0f172a; width: 280px; border-radius: 15px; padding: 20px; text-align: left; box-shadow: 0 10px 20px rgba(0,0,0,0.3); }
+  .tarjeta h2 { font-size: 38px; margin: 0; color: #0f172a; }
+  .tarjeta small { color: #64748b; font-weight: bold; }
+  .divisores { background: #f1f5f9; padding: 10px; border-radius: 10px; margin-top: 12px; font-size: 14px; }
+  .suma { color: #16a34a; font-weight: bold; margin-top: 8px; }
+  .footer { margin-top: 30px; color: #94a3b8; font-size: 13px; }
+</style>
+</head>
+<body>
+
+<h1>✨ Los 5 Números Perfectos ✨</h1>
+<p>Un número es <b>perfecto</b> cuando la suma de sus divisores (sin contar al mismo número) es igual al mismo número.</p>
+
+<div class="contenedor">
+
+  <div class="tarjeta">
+    <small>N°1 - Descubierto por los griegos</small>
+    <h2>6</h2>
+    <div class="divisores"><b>Divisores:</b> 1, 2, 3</div>
+    <div class="suma">1 + 2 + 3 = 6 ✅</div>
+  </div>
+
+  <div class="tarjeta">
+    <small>N°2</small>
+    <h2>28</h2>
+    <div class="divisores"><b>Divisores:</b> 1, 2, 4, 7, 14</div>
+    <div class="suma">1 + 2 + 4 + 7 + 14 = 28 ✅</div>
+  </div>
+
+  <div class="tarjeta">
+    <small>N°3</small>
+    <h2>496</h2>
+    <div class="divisores"><b>Divisores:</b> 1, 2, 4, 8, 16, 31, 62, 124, 248</div>
+    <div class="suma">Suma = 496 ✅</div>
+  </div>
+
+  <div class="tarjeta">
+    <small>N°4</small>
+    <h2>8,128</h2>
+    <div class="divisores"><b>Divisores:</b> 1, 2, 4, 8, 16, 32, 64, 127, 254, 508, 1016, 2032, 4064</div>
+    <div class="suma">Suma = 8,128 ✅</div>
+  </div>
+
+  <div class="tarjeta">
+    <small>N°5 - El gigante</small>
+    <h2>33,550,336</h2>
+    <div class="divisores"><b>Divisores:</b> 1, 2, 4, 8, 16, 32, 64, 128, 256, 512, 1024, 2048, 4096, 8191, 16382, ... y más hasta 16,775,168</div>
+    <div class="suma">Suma = 33,550,336 ✅</div>
+  </div>
+
+</div>
+
+<div class="footer">Murrieta Perez Manuel| Números Perfectos</div>
+
+</body>
+</html>
