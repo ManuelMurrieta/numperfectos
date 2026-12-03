@@ -2,22 +2,34 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
-<title>10 Primeros Primos</title>
+<title>10 Primos con while</title>
 </head>
 <body>
-<h1>Los 10 primeros números primos</h1>
-<p>Un primo solo se divide entre 1 y él mismo.</p>
-<ul>
-  <li>1° - 2</li>
-  <li>2° - 3</li>
-  <li>3° - 5</li>
-  <li>4° - 7</li>
-  <li>5° - 11</li>
-  <li>6° - 13</li>
-  <li>7° - 17</li>
-  <li>8° - 19</li>
-  <li>9° - 23</li>
-  <li>10° - 29</li>
-</ul>
+<h1>Los 10 primeros primos</h1>
+<ul id="lista"></ul>
+
+<script>
+let lista = document.getElementById("lista");
+let contador = 0;
+let numero = 2;
+
+while (contador < 10) {
+  let esPrimo = true;
+  let divisor = 2;
+
+  while (divisor < numero) {
+    if (numero % divisor === 0) {
+      esPrimo = false;
+    }
+    divisor++;
+  }
+
+  if (esPrimo) {
+    lista.innerHTML += "<li>" + numero + "</li>";
+    contador++;
+  }
+  numero++;
+}
+</script>
 </body>
 </html>
